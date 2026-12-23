@@ -1,0 +1,5 @@
+
+data/*.*
+data/embeddings/*
+data/cropped_faces/*
+data/img_align_celeba
