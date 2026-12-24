@@ -10,4 +10,5 @@ dependencies = [
     "opencv-utils>=0.0.2",
     "pgvector>=0.5.1",
     "pillow>=12.3.0",
+    "tqdm>=4.70.2",
 ]
